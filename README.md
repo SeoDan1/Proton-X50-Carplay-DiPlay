@@ -1,4 +1,5 @@
-This serves as a list of APKs that has been tested personally on my X50.
+This serves as a list of APKs that has been tested personally on my X50.\
+Check the releases for the APKs.\
 
 Car Details:\
 Proton X50\
