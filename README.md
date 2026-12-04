@@ -1,6 +1,6 @@
 This serves as a list of APKs that has been tested personally on my X50.
 
-Car Details:
+Car Details:\
 Proton X50\
 2021\
 Flagship
