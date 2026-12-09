@@ -9,6 +9,7 @@ This repository documents the reverse-engineering findings, Bluetooth/SPP probe 
 1. **Wired CarPlay (USB OTG) Works Natively via Custom DiPlay:** Wired mode negotiates iAP2/NCM directly over the front console USB OTG port, bypassing the proprietary Bluetooth stack entirely while preserving native steering-wheel media controls.
 2. **Pure-APK Wireless CarPlay Is Blocked on Unrooted Stock Firmware:** While the Java AIDL layer (`com.nforetek.bt` / `NfServiceSpp`) is exported and callable by unprivileged apps, the underlying root daemon (`/system/bin/gocsdk`) lacks an `AT#` command handler for 128-bit iAP2 UUID discovery (`00000000-deca-fade-deca-deafdecacafe`).
 3. **Steering-Wheel Media Keys Require Native Middleware Integration:** Hardware media buttons route from the MCU over UART (`RPCUART` / `RpcService`) through `ConnectService` rather than standard Android `KeyEvent`s, meaning generic third-party dongle apps (e.g., AutoKit) will not respond to steering-wheel track controls without a custom bridge.
+4. **Media Keys Enabled** In the latest APK, by integrating SYOK App's behavior towards Media Keys, it has been tested to work in the car.
 
 ---
 
